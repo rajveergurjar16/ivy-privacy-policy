@@ -1,1 +1,0 @@
-# ivy-privacy-policy
